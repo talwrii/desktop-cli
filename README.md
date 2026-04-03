@@ -18,3 +18,7 @@ pipx instal desktop-cli
 
 `desktop path obsidian.destop`
 
+## About me
+I am making tools or reading and agency with and without AI. Read my [blog](https://readwithai.substack.com) or follow me on [X](https://x.com/readwithai).
+
+I also produce a stream of tools like this as part of my work. You might like to follow me here on github if this tool is useful.
